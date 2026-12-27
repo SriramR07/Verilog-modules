@@ -5,3 +5,5 @@ sim
 sim
 a.out
 *.vcd
+wrr_sim
+wrr_check
