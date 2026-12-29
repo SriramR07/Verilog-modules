@@ -7,3 +7,5 @@ a.out
 *.vcd
 wrr_sim
 wrr_check
+fp_sim
+fp_check
